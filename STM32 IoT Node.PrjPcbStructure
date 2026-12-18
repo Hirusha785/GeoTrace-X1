@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=01_Power_Supply.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=01_Power_Supply.SchDoc|FileName=02_SIM808.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=01_Power_Supply.SchDoc|FileName=03_STM32_Controller.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=01_Power_Supply.SchDoc|FileName=04_Interfaces.SchDoc|SheetNumber=4
