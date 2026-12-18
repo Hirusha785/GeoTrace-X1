@@ -18,7 +18,8 @@
 
   <br><br>
 
-  <img src="assets/renders/isometric-hero.png" width="750" alt="GeoTrace X1">
+<img width="265" height="176" alt="Screenshot 2026-12-17 223438" src="https://github.com/user-attachments/assets/57804d16-0e7d-451f-b35b-e37f9469d015" />
+
 
   <p>
     <b>Custom Hardware · Embedded Systems · IoT Connectivity</b>
@@ -158,10 +159,6 @@
 
 <div align="center">
   <img width="1075" height="717" alt="Screenshot 2026-12-17 231318" src="https://github.com/user-attachments/assets/ce22bdc0-060e-41a8-877e-dba807a9063d" />
-
-  <img src="assets/layout/pcb-layout.png"
-       width="850"
-       alt="GeoTrace X1 PCB Layout">
 </div>
 
 <h2>📑 Schematic Design</h2>
